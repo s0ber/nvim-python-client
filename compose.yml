@@ -1,0 +1,12 @@
+name: 'nvim-python-client'
+services:
+  nvim_client:
+    container_name: nvim-client
+    build: .
+    user: root
+    ports:
+      - 3007:3007
+    volumes:
+      - .:/app:cached
+    stdin_open: true
+    tty: true
